@@ -1,0 +1,9 @@
+/* TEAM */
+Company: The Sanctuary
+Website: https://sanctuarysenior.com/
+Location: Charlotte, NC
+
+//* SITE */
+Published: 2026-06-27
+Language: English
+Doctype: HTML5
